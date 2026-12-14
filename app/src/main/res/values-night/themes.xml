@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NavView_Practica" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uteq_green</item>
+        <item name="colorOnPrimary">#00391B</item>
+        <item name="colorPrimaryContainer">@color/uteq_green_container</item>
+        <item name="colorOnPrimaryContainer">@color/uteq_on_green_container</item>
+        <item name="colorSecondary">@color/uteq_gold</item>
+        <item name="colorOnSecondary">#3A2A00</item>
+        <item name="colorSecondaryContainer">@color/uteq_gold_container</item>
+        <item name="colorOnSecondaryContainer">@color/uteq_on_gold_container</item>
+        <item name="colorTertiary">@color/uteq_blue</item>
+        <item name="colorSurface">@color/uteq_surface</item>
+        <item name="colorOnSurface">@color/uteq_on_surface</item>
+        <item name="colorSurfaceVariant">@color/uteq_surface_container_high</item>
+        <item name="colorOnSurfaceVariant">@color/uteq_on_surface_variant</item>
+        <item name="colorOutline">@color/uteq_outline</item>
+        <item name="android:windowBackground">@color/uteq_surface</item>
+        <item name="android:statusBarColor">@color/uteq_green_dark</item>
+        <item name="android:navigationBarColor">@color/uteq_green_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
